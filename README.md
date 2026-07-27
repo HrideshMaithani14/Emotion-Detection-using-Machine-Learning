@@ -46,16 +46,4 @@ Run Inference:
 Open the Jupyter Notebook or run the detection script to start the webcam feed.
 
 👤 Author
-Hridesh Maithani BCA Student | Aspiring Data Scientist GitHub | LinkedIn
-
-
----
-
-### How to add this to your GitHub:
-1. Create a new file in your local folder called `README.md`.
-2. Paste the code above into it.
-3. In your terminal, run:
-   ```powershell
-   git add README.md
-   git commit -m "Added professional README"
-   git push origin main
+Hridesh Maithani BCA Student | Aspiring Data Scientist 
