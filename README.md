@@ -31,8 +31,8 @@ $$L = -\sum_{i=1}^{C} y_i \log(\hat{y}_i)$$
 
 ## 📈 Performance
 The model achieves high precision on distinct emotions like **Happy** and **Surprised**.
-* **Training Accuracy:** ~XX% (Fill this based on your notebook result)
-* **Validation Accuracy:** ~XX% 
+* **Training Accuracy:** ~75% (Fill this based on your notebook result)
+* **Validation Accuracy:** 70% 
 
 ## 💻 How to Run
 1. **Clone the repo:**
